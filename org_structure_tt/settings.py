@@ -41,11 +41,11 @@ INSTALLED_APPS = [
 THIRD_PARTY_APPS = [
     'rest_framework',
     'drf_spectacular',
+    'mptt',
 ]
 
 LOCAL_APPS = [
-    'apps.departments',
-    'apps.employees',
+    'apps.structure',
 ]
 
 INSTALLED_APPS += THIRD_PARTY_APPS
