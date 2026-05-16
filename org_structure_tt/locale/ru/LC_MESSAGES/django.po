@@ -1,0 +1,184 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-16 18:09+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || "
+"(n%100>=11 && n%100<=14)? 2 : 3);\n"
+#: org_structure_tt/apps/structure/apps.py:8
+msgid "Structure"
+msgstr "Структура"
+
+#: org_structure_tt/apps/structure/models.py:10
+msgid "Name"
+msgstr "Название подразделения"
+
+#: org_structure_tt/apps/structure/models.py:18
+msgid "Parent department"
+msgstr "Родительское подразделение"
+
+#: org_structure_tt/apps/structure/models.py:22
+#: org_structure_tt/apps/structure/models.py:67
+msgid "Creation date"
+msgstr "Дата создания"
+
+#: org_structure_tt/apps/structure/models.py:26
+#: org_structure_tt/apps/structure/models.py:71
+msgid "Update date"
+msgstr "Дата редактирования"
+
+#: org_structure_tt/apps/structure/models.py:30
+#: org_structure_tt/apps/structure/models.py:50
+msgid "Department"
+msgstr "Подразделение"
+
+#: org_structure_tt/apps/structure/models.py:31
+msgid "Departments"
+msgstr "Подразделения"
+
+#: org_structure_tt/apps/structure/models.py:54
+msgid "Full name"
+msgstr "ФИО"
+
+#: org_structure_tt/apps/structure/models.py:58
+msgid "Position"
+msgstr "Должность"
+
+#: org_structure_tt/apps/structure/models.py:63
+msgid "Hire date"
+msgstr "Дата устройства"
+
+#: org_structure_tt/apps/structure/models.py:75
+msgid "Employee"
+msgstr "Сотрудник"
+
+#: org_structure_tt/apps/structure/models.py:76
+msgid "Employees"
+msgstr "Сотрудники"
+
+#: org_structure_tt/apps/structure/serializers.py:17
+msgid "Department name is required."
+msgstr "Требуется указать название отдела."
+
+#: org_structure_tt/apps/structure/serializers.py:18
+msgid "Department name cannot be empty."
+msgstr ""
+
+#: org_structure_tt/apps/structure/serializers.py:19
+msgid "Department name cannot be null."
+msgstr "Название подразделения не может быть пустым."
+
+#: org_structure_tt/apps/structure/serializers.py:20
+msgid "Department name cannot exceed 200 characters."
+msgstr "Название подразделения не может превышать 200 символов."
+
+#: org_structure_tt/apps/structure/serializers.py:30
+msgid "Parent department does not exist."
+msgstr "Родительского подразделения не существует."
+
+#: org_structure_tt/apps/structure/serializers.py:31
+msgid "Parent department id must be an integer."
+msgstr "Идентификатор родительского подразделения должен быть целым числом."
+
+#: org_structure_tt/apps/structure/serializers.py:54
+#, python-brace-format
+msgid "Department with name \"{name}\" already exists at this level."
+msgstr "Отдел с названием \"{name}\" уже существует на этом уровне."
+
+#: org_structure_tt/apps/structure/serializers.py:66
+msgid "Full name is required."
+msgstr "Обязательно укажите ФИО"
+
+#: org_structure_tt/apps/structure/serializers.py:67
+msgid "Full name cannot be empty."
+msgstr "ФИО не может быть пустым."
+
+#: org_structure_tt/apps/structure/serializers.py:68
+msgid "Full name cannot be null."
+msgstr "ФИО не может быть null."
+
+#: org_structure_tt/apps/structure/serializers.py:69
+msgid "Full name cannot exceed 200 characters."
+msgstr "ФИО не может превышать 200 символов."
+
+#: org_structure_tt/apps/structure/serializers.py:76
+msgid "Position is required."
+msgstr "Должность обязательна."
+
+#: org_structure_tt/apps/structure/serializers.py:77
+msgid "Position cannot be empty."
+msgstr "Должность не может быть пуста."
+
+#: org_structure_tt/apps/structure/serializers.py:78
+msgid "Position cannot be null."
+msgstr "Должность не может быть null."
+
+#: org_structure_tt/apps/structure/serializers.py:79
+msgid "Position cannot exceed 200 characters."
+msgstr "Должность не может превышать 200 символов."
+
+#: org_structure_tt/apps/structure/serializers.py:99
+msgid "Hired date cannot be in the future."
+msgstr "Дата приема на работу не может быть в будущем."
+
+#: org_structure_tt/apps/structure/serializers.py:200
+msgid "Department cannot be parent of itself."
+msgstr "Департамент не может быть сам себе родительским."
+
+#: org_structure_tt/apps/structure/serializers.py:203
+msgid "Cannot move department inside its subtree."
+msgstr "Невозможно переместить отдел внутри его поддерева."
+
+#: org_structure_tt/apps/structure/serializers.py:206
+msgid "Department with this name already exists at this level."
+msgstr "Подразделение с таким названием уже существует на этом уровне."
+
+#: org_structure_tt/apps/structure/validators.py:18
+msgid "Depth must be a valid integer."
+msgstr "Глубина должна быть допустимым целым числом."
+
+#: org_structure_tt/apps/structure/validators.py:21
+msgid "Depth must be between 1 and 5."
+msgstr "Глубина должна быть в пределах от 1 до 5."
+
+#: org_structure_tt/apps/structure/validators.py:44
+msgid "Must be \"true\" or \"false\""
+msgstr "Должно быть \"true\" или \"false\""
+
+#: org_structure_tt/apps/structure/validators.py:55
+msgid "This query parameter is required."
+msgstr "Этот параметр запроса обязателен."
+
+#: org_structure_tt/apps/structure/validators.py:58
+msgid "Mode must be \"cascade\" or \"reassign\"."
+msgstr "Режим должен быть \"cascade\" или \"reassign\"."
+
+#: org_structure_tt/apps/structure/validators.py:73
+msgid "This query parameter is required for reassign mode."
+msgstr "Этот параметр запроса необходим для режима удаления reassign."
+
+#: org_structure_tt/apps/structure/validators.py:78
+msgid "Must be a valid integer."
+msgstr "Должно быть допустимым целым числом."
+
+#: org_structure_tt/apps/structure/views.py:136
+msgid "Cannot reassign employees to the same department."
+msgstr "Невозможно перевести сотрудников в один и тот же отдел."
+
+#: org_structure_tt/apps/structure/views.py:141
+msgid "Cannot reassign employees into department subtree being deleted."
+msgstr "Невозможно переназначить сотрудников в удаляемое подразделение отдела."
